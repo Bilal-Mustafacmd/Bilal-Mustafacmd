@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Bilal 👋
 
-<!--
-**Bilal-Mustafacmd/Bilal-Mustafacmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm building my portfolio and sharing my work here.
 
-Here are some ideas to get you started:
+## My Skills
+- Add your skills here
+- Virtual box, Wireshark, Autopsy, Cisco packet tracer, Windows event manager
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+- Add your project links here
+
+## Contact
+- LinkedIn: Add your link
