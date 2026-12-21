@@ -4,11 +4,11 @@
 I'm building my portfolio and sharing my work here.
 
 ## My Skills
-- Add your skills here
+- Critical thinking, Adaptability, Networking Fundamentals, Scripting & Automation
 - Virtual box, Wireshark, Autopsy, Cisco packet tracer, Windows event manager
 
 ## My Projects
 - Add your project links here
 
 ## Contact
-- LinkedIn: Add your link
+- Linkedin: https://www.linkedin.com/in/bilal-mustafa-900884334/
