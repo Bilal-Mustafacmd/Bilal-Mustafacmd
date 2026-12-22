@@ -8,7 +8,9 @@ I'm building my portfolio and sharing my work here.
 - Virtual box, Wireshark, Autopsy, Cisco packet tracer, Windows event manager
 
 ## My Projects
-- Add your project links here
+- Windows events manger lab
+- Wireshark packet analysis lab
+- 
 
 ## Contact
 - Linkedin: https://www.linkedin.com/in/bilal-mustafa-900884334/
